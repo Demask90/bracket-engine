@@ -1,5 +1,7 @@
 # bracket-engine
 
+[![test](https://github.com/Demask90/bracket-engine/actions/workflows/test.yml/badge.svg)](https://github.com/Demask90/bracket-engine/actions/workflows/test.yml)
+
 A small, dependency-free Java 21 library that draws and runs tournament brackets for individual competitions
 (combat sports, but nothing in it is tied to one sport or federation).
 
